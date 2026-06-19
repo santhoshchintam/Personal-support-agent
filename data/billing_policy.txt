@@ -1,0 +1,42 @@
+BILLING POLICY & INVOICING GUIDE
+
+ARTICLE 1: Refund Policy and Guidelines
+ID: KB-BILL-001
+Category: Refunds
+Details:
+Our customer refund policy allows users to request a full refund within 14 days of their initial subscription purchase. After 14 days, refunds are not issued, but you can cancel your subscription to prevent future renewals. Refunds take between 5 to 10 business days to appear on your bank statement.
+
+ARTICLE 2: Subscription Tiers and Pricing
+ID: KB-BILL-002
+Category: Tiers
+Details:
+We offer three distinct plans:
+1. Free Plan: $0/month. Includes 100 API calls/day, basic support.
+2. Pro Plan: $29/month. Includes 50,000 API calls/day, priority email support, 2 users.
+3. Enterprise Plan: $299/month. Includes unlimited API calls, dedicated account manager, SLA uptime guarantees.
+
+ARTICLE 3: Downloading and Accessing Invoices
+ID: KB-BILL-003
+Category: Invoicing
+Details:
+To download past invoices:
+1. Log into your dashboard.
+2. Click on Settings in the left navigation sidebar.
+3. Select the 'Billing & Invoices' tab.
+4. Under 'Invoice History', click the 'Download PDF' button next to the invoice date.
+
+ARTICLE 4: Resolving Duplicate Billing Charges
+ID: KB-BILL-004
+Category: Billing Errors
+Details:
+Duplicate charges can occur if you click the submit button multiple times during checkout or if your session times out. If you notice duplicate charges on your credit card statement:
+1. Retrieve the Invoice IDs from your billing settings.
+2. Verify if the charges are 'Pending' or 'Cleared'. Pending charges usually clear automatically within 48 hours.
+3. Contact customer support with the Invoice IDs for immediate reversal if they clear.
+
+ARTICLE 5: Updating Payment Information
+ID: KB-BILL-005
+Category: Payments
+Details:
+To update credit cards or payment methods:
+Go to Settings -> Billing -> Payment Methods. Click 'Add Card', enter details, and select 'Set as Default'. We support Visa, Mastercard, American Express, and PayPal.

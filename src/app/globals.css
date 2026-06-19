@@ -1,0 +1,132 @@
+:root {
+  --bg-color: #080b10;
+  --panel-bg: rgba(17, 22, 31, 0.75);
+  --border-color: #21262d;
+  --border-focus: #388bfd;
+  
+  --text-main: #c9d1d9;
+  --text-muted: #8b949e;
+  --text-bright: #f0f6fc;
+  
+  --accent-blue: #58a6ff;
+  --accent-purple: #bc8cff;
+  
+  --persona-tech-bg: rgba(56, 139, 253, 0.15);
+  --persona-tech-text: #58a6ff;
+  --persona-tech-border: rgba(56, 139, 253, 0.4);
+  
+  --persona-frustrated-bg: rgba(248, 81, 73, 0.15);
+  --persona-frustrated-text: #ff7b72;
+  --persona-frustrated-border: rgba(248, 81, 73, 0.4);
+  
+  --persona-exec-bg: rgba(210, 153, 34, 0.15);
+  --persona-exec-text: #d29922;
+  --persona-exec-border: rgba(210, 153, 34, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Panel styles */
+.glass-panel {
+  background: var(--panel-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Gradient text */
+.gradient-title {
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8b949e;
+}
+
+/* Custom badges */
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-tech {
+  background-color: var(--persona-tech-bg);
+  color: var(--persona-tech-text);
+  border: 1px solid var(--persona-tech-border);
+}
+
+.badge-frustrated {
+  background-color: var(--persona-frustrated-bg);
+  color: var(--persona-frustrated-text);
+  border: 1px solid var(--persona-frustrated-border);
+}
+
+.badge-exec {
+  background-color: var(--persona-exec-bg);
+  color: var(--persona-exec-text);
+  border: 1px solid var(--persona-exec-border);
+}
+
+/* Code block styles */
+pre, code {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  background-color: rgba(110, 118, 129, 0.1);
+  border-radius: 6px;
+  font-size: 85%;
+}
+
+pre {
+  padding: 16px;
+  overflow: auto;
+  line-height: 1.45;
+  border: 1px solid var(--border-color);
+}
+
+code {
+  padding: 0.2em 0.4em;
+}
+
+pre code {
+  padding: 0;
+  background-color: transparent;
+  font-size: 100%;
+}
